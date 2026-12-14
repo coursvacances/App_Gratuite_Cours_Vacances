@@ -1,0 +1,31 @@
+{
+  "name": "COURS DE VACANCES AYOU - Gratuite",
+  "short_name": "AYOU Gratuite",
+  "description": "Version gratuite 100% sans internet - Cours de Vacances AYOU - TIgor-TIC",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f3d2e",
+  "theme_color": "#008751",
+  "icons": [
+    {
+      "src": "IMG-20261214-WA6101.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "IMG-20261214-WA6101.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "IMG-20261214-WA6101.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
